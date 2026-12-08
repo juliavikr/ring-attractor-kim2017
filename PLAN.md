@@ -53,7 +53,7 @@ Swap roles freely if you prefer, but change this table when you do.
 |---|---|---|---|
 | [x] | Create the GitHub repo, push this folder, invite the other two (see README §"Put it on GitHub") | Julia | — |
 | [x] | Run `tools/setup_github.sh` once to create the issues + milestones board | Julia | Luiz |
-| [ ] | Clone, install (`pip install -r requirements.txt`), run `pytest -q` → all green | **Julia** | — |
+| [x] | Clone, install (`pip install -r requirements.txt`), run `pytest -q` → all green | **Julia** | — |
 | [ ] | (same) | **Luiz** | — |
 | [ ] | (same) | **Elizabeth** | — |
 | [ ] | Everyone reads `docs/GIT_WORKFLOW.md` and makes one test commit (add your name to `docs/meetings/2026-11-24_kickoff.md`) | all | — |

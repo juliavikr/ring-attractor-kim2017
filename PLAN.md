@@ -90,19 +90,19 @@ Work on a branch, open a Pull Request, reviewer approves → merge. (See `docs/G
 
 ### Fig. 2: competition between bumps (optogenetics) · Owner **Elizabeth** · Reviewer **Luiz**
 `scripts/fig2_competition.py`
-- [ ] 1. Stimulation trial: new bump replaces old bump
-- [ ] 2. Heatmap + PVA (Fig. 2C) and stimulated vs old-bump activity (Fig. 2D)
-- [ ] 3. Suppression vs distance (Fig. 2F)
-- [ ] 4. Same with the global model: compare
-- [ ] 5. Final figure saved
+- [x] 1. Stimulation trial: new bump replaces old bump
+- [x] 2. Heatmap + PVA (Fig. 2C) and stimulated vs old-bump activity (Fig. 2D)
+- [x] 3. Suppression vs distance (Fig. 2F)
+- [x] 4. Same with the global model: compare
+- [x] 5. Final figure saved
 
 ### Fig. 3: drift after stimulation, local vs WTA · Owner **Elizabeth** · Reviewer **Luiz**
 `scripts/fig3_drift.py`
-- [ ] 1. 30 noisy trials, local model: bump survives and drifts
-- [ ] 2. Position-vs-time plot (Fig. 3B)
-- [ ] 3. Drift-distance histogram (Fig. 3D)
-- [ ] 4. WTA comparison (fig. S3E idea)
-- [ ] 5. Final figure saved
+- [x] 1. 30 noisy trials, local model: bump survives and drifts
+- [x] 2. Position-vs-time plot (Fig. 3B)
+- [x] 3. Drift-distance histogram (Fig. 3D)
+- [x] 4. WTA comparison (fig. S3E idea)
+- [x] 5. Final figure saved
 
 ### Fig. 4: jump vs flow · Owner **Luiz** · Reviewer **Julia**
 `scripts/fig4_jump_vs_flow.py` (✅ runs already) + `scripts/fig4G_jump_threshold.py` (TODO)

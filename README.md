@@ -28,7 +28,8 @@ Then open **[PLAN.md](PLAN.md)**. It has the full checklist, who does what, and 
 ├── PLAN.md                    ← 📋 THE PLAN: checklist, roles, timeline (tick boxes here)
 ├── src/ring_model.py          ← the model (commented line by line, read it!)
 ├── notebooks/
-│   └── 01_tutorial_first_bump.ipynb   ← start here: build your first ring attractor
+│   ├── 01_tutorial_first_bump.ipynb   ← start here: build your first ring attractor
+│   └── 02_reproduce_fig2_fig3.ipynb   ← how we reproduced Fig. 2 and Fig. 3 (Elizabeth)
 ├── scripts/                   ← one script per paper figure we reproduce
 │   ├── fig1_tracking_and_darkness.py   TODO  (Julia)
 │   ├── fig2_competition.py             TODO  (Elizabeth)

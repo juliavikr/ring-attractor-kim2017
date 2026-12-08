@@ -9,7 +9,6 @@
 > - Tick a box by changing `[ ]` to `[x]` and commit (`git commit -m "plan: tick Fig 2 step 1"`).
 > - Every task has **one owner** (responsible) and **one reviewer** (checks it and must understand it).
 >   The reviewer is how all three of us keep control of the whole project.
-> - Running late? Write it under **⚠️ Blockers** at the bottom *the same day*. Don't wait for the meeting.
 
 ---
 
@@ -47,7 +46,7 @@ Swap roles freely if you prefer, but change this table when you do.
 
 ---
 
-## 🔎 Phase 0: Setup (Tue 24 – Wed 25 Nov)
+## 🔎 Phase 0: Setup
 
 | ✓ | Task | Owner | Reviewer |
 |---|---|---|---|
@@ -56,27 +55,25 @@ Swap roles freely if you prefer, but change this table when you do.
 | [x] | Clone, install (`pip install -r requirements.txt`), run `pytest -q` → all green | **Julia** | — |
 | [ ] | (same) | **Luiz** | — |
 | [ ] | (same) | **Elizabeth** | — |
-| [ ] | Everyone reads `docs/GIT_WORKFLOW.md` and makes one test commit (add your name to `docs/meetings/2026-11-24_kickoff.md`) | all | — |
 | [ ] | Put the paper PDF in `papers/` locally (it's git-ignored; **do not** push it, it's copyrighted) | all | — |
 | [ ] | Download the supplementary materials (has the model equations: fig. S3, S4 + Supplementary Text) | Luiz | — |
 
-## 🔎 Phase 1: Understand (Tue 24 – Sun 29 Nov) → **M1**
+## 🔎 Phase 1: Understand → **M1**
 
 | ✓ | Task | Owner | Reviewer |
 |---|---|---|---|
-| [ ] | Work through `docs/LEARNING_GUIDE.md` part A (background) | all | — |
-| [ ] | Read the paper with the reading guide in `docs/PAPER_NOTES.md` | all | — |
-| [ ] | Tutorial 01 done (`notebooks/01_tutorial_first_bump.ipynb`): **Julia** | Julia | Elizabeth |
+| [x] | Work through `docs/LEARNING_GUIDE.md` part A (background) | all | — |
+| [x] | Read the paper with the reading guide in `docs/PAPER_NOTES.md` | all | — |
+| [x] | Tutorial 01 done (`notebooks/01_tutorial_first_bump.ipynb`): **Julia** | Julia | Elizabeth |
 | [ ] | Tutorial 01 done: **Luiz** | Luiz | Julia |
 | [ ] | Tutorial 01 done: **Elizabeth** | Elizabeth | Luiz |
 | [ ] | Write 5–8 bullet "biology cheat sheet" (fly, central complex, E-PG, EB, PB, GCaMP, CsChrimson) in `docs/PAPER_NOTES.md` | Julia | Elizabeth |
 | [ ] | Write "model in plain words" (equation, 3 connectivities, what jump/flow means) in `docs/PAPER_NOTES.md` | Luiz | Julia |
 | [ ] | Write "the experiments in plain words" (Fig. 2, 3, 4E–G protocols) in `docs/PAPER_NOTES.md` | Elizabeth | Luiz |
-| [ ] | 🟢 **Fri 27 Nov meeting**: each person explains one figure (Julia: Fig 1 · Elizabeth: Fig 2+3 · Luiz: Fig 4) | all | — |
-| [ ] | Make a list of questions for the professor (anything unclear in the paper) | all | — |
+| [ ] | each person explains one figure (Julia: Fig 1 · Elizabeth: Fig 2+3 · Luiz: Fig 4) | all | — |
 | [ ] | **M1 ✅**: each of us can answer the 4 questions at the end of Tutorial 01 *without notes* | all | — |
 
-## 🧪 Phase 2: Simulate (Mon 30 Nov – Sun 6 Dec) → **M2**
+## 🧪 Phase 2: Simulate → **M2**
 
 Each figure task has a starter script with step-by-step TODOs and *checked* hint values.
 Work on a branch, open a Pull Request, reviewer approves → merge. (See `docs/GIT_WORKFLOW.md`.)
@@ -122,7 +119,7 @@ Work on a branch, open a Pull Request, reviewer approves → merge. (See `docs/G
 - [ ] `results/RESULTS_LOG.md`: one paragraph per figure: what we did, what matched the paper, what didn't, and why
 - [ ] 🟢 **Sun 6 Dec / M2 ✅**: all figures exist; we agree on the **story** of the talk (`docs/PRESENTATION_OUTLINE.md`)
 
-## 🎤 Phase 3: Presentation (Mon 7 – Mon 14 Dec) → **M3**
+## 🎤 Phase 3: Presentation → **M3**
 
 | ✓ | Task | Owner | Reviewer | Due |
 |---|---|---|---|---|
@@ -131,8 +128,6 @@ Work on a branch, open a Pull Request, reviewer approves → merge. (See `docs/G
 | [ ] | Slides: the model + Fig. 4 + our phase diagrams (≈ 6 min) | Luiz | Julia | Wed 9 Dec |
 | [ ] | Slides: Fig. 2 + Fig. 3 + conclusions (≈ 6 min) | Elizabeth | Luiz | Wed 9 Dec |
 | [ ] | Final figure polish: same font sizes, colours, labels in all our plots | Luiz | Elizabeth | Wed 9 Dec |
-| [ ] | 🟢 **Thu 10 Dec**: slides review + Rehearsal 1 (timed, note what's too long) | all | — | Thu 10 Dec |
-| [ ] | Fix slides after rehearsal 1 | all | — | Sat 12 Dec |
 | [ ] | Prepare 5 likely questions + answers (`docs/PRESENTATION_OUTLINE.md`) | Elizabeth | all | Sat 12 Dec |
 | [ ] | 🟢 **Mon 14 Dec**: Rehearsal 2 (final, ≤ 20 min, with Q&A) | all | — | Mon 14 Dec |
 | [ ] | Export slides to PDF + push to `presentation/`; tag the repo `v1.0` | Julia | — | Mon 14 Dec |
@@ -147,11 +142,7 @@ Work on a branch, open a Pull Request, reviewer approves → merge. (See `docs/G
 4. The reviewer has run it and can explain it in 1 minute.
 
 ## ⚠️ Blockers / risks (write here as soon as something goes wrong)
-| Date | Who | Problem | Help needed from |
-|---|---|---|---|
-| | | | |
 
 **Known risks & fallbacks**
-- *A figure doesn't work by Wed 2 Dec* → ask in the group the same day; reduce scope (e.g., skip Fig. 3 WTA part). Fig. 4 already works, so we always have a core result.
-- *Someone is sick in week 3* → every part has a reviewer who understands it and can present it.
+- *A figure doesn't work by * → ask in the group the same day; reduce scope (e.g., skip Fig. 3 WTA part). Fig. 4 already works, so we always have a core result.
 - *Real data too big / unclear format* → it's a stretch goal; skip it without guilt.

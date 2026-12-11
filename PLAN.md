@@ -85,8 +85,6 @@ Work on a branch, open a Pull Request, reviewer approves → merge. (See `docs/G
 - [ ] 3. 3-row figure like Fig. 1G (heatmap / PVA vs cue / unwrapped)
 - [ ] 4. Summary stats: number of bumps, width, PVA–cue correlation (Fig. 1I–K)
 - [ ] 5. Noise in darkness: slow drift, no disappearance
-- [ ] 6. Bonus slide: same simulation with `W = 0` (no ring attractor)
-- [ ] ⭐ Stretch: real data PVA from the Janelia "visual environments" dataset (`data/README.md`)
 
 ### Fig. 2: competition between bumps (optogenetics) · Owner **Elizabeth** · Reviewer **Luiz**
 `scripts/fig2_competition.py`

@@ -67,11 +67,6 @@ Then open **[PLAN.md](PLAN.md)**. It has the full checklist, who does what, and 
 
 ![Fig 4D](figures/fig4D_phase_diagrams.png)
 
-3. Repo **Settings → Collaborators** → invite Luiz and Elizabeth.
-4. Optional but recommended: install the [GitHub CLI](https://cli.github.com/), run `gh auth login`, then
-   `bash tools/setup_github.sh` to create all tasks as **Issues** grouped in 3 **Milestones** (M1/M2/M3).
-   Then make a **Project board** (repo → Projects → New → Board) and add the issues. You'll see To do / In progress / Done at a glance.
-
 ## 📚 Credits
 - Original model code: [hrouault/RingAttractor](https://github.com/hrouault/RingAttractor) (C++, © 2016 HHMI, BSD-3). Our `src/ring_model.py` is a simplified Python translation; see [NOTICE](NOTICE).
 - Original data: [Janelia download page](https://research.janelia.org/jayaraman/KimRouaultScience2017_Downloads/).

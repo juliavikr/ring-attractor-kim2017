@@ -80,11 +80,11 @@ Work on a branch, open a Pull Request, reviewer approves → merge. (See `docs/G
 
 ### Fig. 1: tracking & persistence in darkness · Owner **Julia** · Reviewer **Elizabeth**
 `scripts/fig1_tracking_and_darkness.py`
-- [ ] 1. Core simulation (from Tutorial 01 §4)
-- [ ] 2. Random-walk heading for the visual cue
-- [ ] 3. 3-row figure like Fig. 1G (heatmap / PVA vs cue / unwrapped)
-- [ ] 4. Summary stats: number of bumps, width, PVA–cue correlation (Fig. 1I–K)
-- [ ] 5. Noise in darkness: slow drift, no disappearance
+- [x] 1. Core simulation (from Tutorial 01 §4)
+- [x] 2. Random-walk heading for the visual cue
+- [x] 3. 3-row figure like Fig. 1G (heatmap / PVA vs cue / unwrapped)
+- [x] 4. Summary stats: number of bumps, width, PVA–cue correlation (Fig. 1I–K)
+- [x] 5. Noise in darkness: slow drift, no disappearance
 
 ### Fig. 2: competition between bumps (optogenetics) · Owner **Elizabeth** · Reviewer **Luiz**
 `scripts/fig2_competition.py`

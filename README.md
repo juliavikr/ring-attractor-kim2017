@@ -30,7 +30,7 @@ Then open **[PLAN.md](PLAN.md)**. It has the full checklist, who does what, and 
 ├── notebooks/
 │   └── 01_tutorial_first_bump.ipynb   ← start here: build your first ring attractor
 ├── scripts/                   ← one script per paper figure we reproduce
-│   ├── fig1_tracking_and_darkness.py   TODO  (Julia)
+│   ├── fig1_tracking_and_darkness.py   draft done, review pending (Julia)
 │   ├── fig2_competition.py             TODO  (Elizabeth)
 │   ├── fig3_drift.py                   TODO  (Elizabeth)
 │   ├── fig4_jump_vs_flow.py            ✅ working example (Luiz explains it)
@@ -54,7 +54,7 @@ Then open **[PLAN.md](PLAN.md)**. It has the full checklist, who does what, and 
 
 | Paper figure | What it shows | Our script | Owner | Status |
 |---|---|---|---|---|
-| Fig. 1G–K | bump tracks visual cue, persists in darkness | `fig1_tracking_and_darkness.py` | Julia | ⬜ |
+| Fig. 1G–K | bump tracks visual cue, persists in darkness | `fig1_tracking_and_darkness.py` | Julia | 🟨 |
 | Fig. 2C–F | artificial bump replaces the old one (competition) | `fig2_competition.py` | Elizabeth | ⬜ |
 | Fig. 3B–D | artificial bump drifts gradually (not WTA) | `fig3_drift.py` | Elizabeth | ⬜ |
 | Fig. 4A–B | example of bump *flow* vs *jump* | `fig4_jump_vs_flow.py` | Luiz | ✅ |
